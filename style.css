@@ -1,0 +1,212 @@
+/* ===============================
+   FONTS (CDNFONTS)
+================================= */
+@import url('https://fonts.cdnfonts.com/css/michroma-2');
+@import url('https://fonts.cdnfonts.com/css/rem');
+@import url('https://fonts.cdnfonts.com/css/valorant');
+
+/* ===============================
+   RESET
+================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===============================
+   BODY
+================================= */
+body {
+    font-family: 'REM', sans-serif;
+    background-color: #121212;
+    color: #e4e4e4;
+    line-height: 1.7;
+}
+
+/* ===============================
+   HEADER
+================================= */
+header {
+    background: linear-gradient(to right, #000000, #1f1f1f);
+    text-align: center;
+    padding: 70px 20px;
+    border-bottom: 3px solid #a4161a;
+}
+
+header h1 {
+    font-family: 'Valorant', sans-serif;
+    font-size: 3.5rem;
+    letter-spacing: 3px;
+    color: #a4161a;
+    margin-bottom: 15px;
+}
+
+header p {
+    max-width: 800px;
+    margin: 10px auto;
+    font-size: 1rem;
+    color: #d6d6d6;
+}
+
+header a {
+    color: #ffd166;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+header a:hover {
+    color: #ffffff;
+}
+
+/* ===============================
+   LAYOUT TABLE
+================================= */
+table {
+    width: 90%;
+    margin: 50px auto;
+    border-collapse: collapse;
+}
+
+/* ===============================
+   SIDEBAR
+================================= */
+td:first-child {
+    background-color: #1b1b1b;
+    padding: 30px 20px;
+    width: 25%;
+}
+
+td:first-child h4 {
+    font-family: 'Michroma', sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    color: #ffd166;
+    margin-bottom: 15px;
+}
+
+aside img {
+    width: 180px;
+    border-radius: 50%;
+    border: 4px solid #a4161a;
+    margin-bottom: 15px;
+    transition: 0.3s ease;
+}
+
+aside img:hover {
+    transform: scale(1.05);
+}
+
+address a {
+    color: #e4e4e4;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 8px;
+    transition: 0.3s;
+}
+
+address a:hover {
+    color: #ffd166;
+}
+
+/* Progress bars */
+progress {
+    width: 100%;
+    height: 10px;
+    margin-top: 5px;
+}
+
+progress::-webkit-progress-bar {
+    background-color: #2c2c2c;
+    border-radius: 20px;
+}
+
+progress::-webkit-progress-value {
+    background-color: #a4161a;
+    border-radius: 20px;
+}
+
+/* ===============================
+   MAIN CONTENT
+================================= */
+td:last-child{
+    background-color: #f5f5f5;
+    color: #222;
+    padding: 40px;
+    border-radius: 8px;
+}
+
+main section {
+    margin-bottom: 40px;
+}
+
+main h2 {
+    font-family: 'Michroma', sans-serif;
+    font-size: 1.4rem;
+    letter-spacing: 2px;
+    color: #a4161a;
+    margin-bottom: 15px;
+}
+
+main h3 {
+    font-family: 'Valorant', sans-serif;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    color: #111;
+    margin-bottom: 10px;
+}
+
+main p {
+    margin-bottom: 15px;
+}
+
+article {
+    margin-bottom: 20px;
+}
+
+/* Time badge */
+time {
+    display: inline-block;
+    background-color: #a4161a;
+    color: #fff;
+    padding: 4px 10px;
+    font-size: 0.8rem;
+    border-radius: 20px;
+    margin-top: 5px;
+}
+
+/* Lists */
+ul {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+/* Details */
+details {
+    background-color: #eeeeee;
+    padding: 10px 15px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+details:hover {
+    background-color: #e0e0e0;
+}
+
+summary {
+    font-weight: bold;
+}
+
+/* ===============================
+   FOOTER
+================================= */
+footer {
+    background: linear-gradient(to right, #000000, #1f1f1f);
+    text-align: center;
+    padding: 40px 20px;
+    color: #ffd166;
+    margin-top: 60px;
+    border-top: 3px solid #a4161a;
+}
